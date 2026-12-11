@@ -5,3 +5,15 @@ main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
 .eyebrow{margin:0 0 4px;color:var(--accent);font-weight:600;font-size:15px;letter-spacing:.02em}
 h1{margin:0 0 16px;font-size:34px;line-height:1.15}h2{margin:36px 0 8px;font-size:22px}h3{margin:24px 0 4px;font-size:18px}
 p,li{color:var(--ink)}a{color:var(--accent)}.date,.foot{color:var(--soft);font-size:15px}.foot{margin-top:48px}
+.answer{font-size:20px;margin:0 0 20px}
+.facts{margin:0 0 20px;display:grid;grid-template-columns:max-content 1fr;gap:8px 16px}.facts dt{font-weight:600}.facts dd{margin:0}
+@media (max-width:560px){.facts{grid-template-columns:1fr}.facts dd{margin:0 0 8px}}
+.note{border-left:4px solid var(--accent);padding:8px 14px;background:rgba(43,108,176,.08)}
+.app-box{margin:36px 0 0;padding:16px 20px;border:1px solid rgba(127,127,127,.3);border-radius:10px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid rgba(127,127,127,.3)}
+.states td:nth-child(n+2),.states th:nth-child(n+2){text-align:right}
+.sheet{margin-top:24px}.log th,.log td{border:1px solid #888;font-size:13px;height:26px}.log th{background:rgba(127,127,127,.12)}
+.fields{font-size:15px}.small{font-size:12px;color:var(--soft)}
+button{font:inherit;padding:8px 18px;border-radius:8px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+@media print{:root{color-scheme:light}html,body{background:#fff;color:#000}main{max-width:none;padding:0}.noprint{display:none}
+.sheet h2{margin-top:0}.log th,.log td{border-color:#000;height:24px;color:#000}.small{color:#333}@page{size:landscape;margin:12mm}}

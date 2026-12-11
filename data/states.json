@@ -1,0 +1,902 @@
+{
+ "checked": "2026-12-10",
+ "note": "Every figure below was read on the state's own page, statute or form on the checked date. 'quote' is the wording found there. A state with status 'unconfirmed' gets no figures on the site.",
+ "states": [
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "status": "ok",
+   "hours": 50,
+   "night": null,
+   "hold": "Under 18: at least 6 months with a Stage I license before applying for Stage II.",
+   "alt": "Instead of the 50 hours, an approved driver education course can be shown.",
+   "certify": "A parent, grandparent, legal guardian or certified driving instructor signs a verification form from the state (form DL-31).",
+   "quote": "Has completed a minimum of 50 hours of behind-the-wheel driving practice",
+   "sources": [
+    {
+     "label": "Alabama Law Enforcement Agency, Graduated Driver License",
+     "url": "https://www.alea.gov/dps/driver-license/license-and-id-cards/graduated-driver-license"
+    },
+    {
+     "label": "Form DL-31",
+     "url": "https://ALEA.gov/sites/default/files/inline-files/DL-31.pdf"
+    }
+   ]
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "status": "ok",
+   "hours": 40,
+   "night": 10,
+   "nightText": "at least 10 in progressively challenging circumstances, such as bad weather and night driving",
+   "hold": "At least 6 months on an instruction permit.",
+   "certify": "A parent, legal guardian or employer provides proof to the department.",
+   "quote": "at least 40 hours of driving experience, including at least 10 hours of driving in progressively challenging circumstances, such as driving in inclement weather and nighttime driving",
+   "sources": [
+    {
+     "label": "Alaska Statutes, Sec. 28.15.055",
+     "url": "https://www.akleg.gov/basis/statutes.asp#28.15.055"
+    }
+   ]
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "status": "ok",
+   "hours": 30,
+   "night": 10,
+   "hold": "At least 6 months on the instruction permit.",
+   "alt": "With a defensive driving school's driver education program: 20 hours, 6 at night. With a driver education program approved by the department: no practice hours are listed.",
+   "certify": "A custodial parent or guardian certifies in writing to the department.",
+   "quote": "at least thirty hours of supervised driving practice ... at least ten of the required practice hours were at night",
+   "sources": [
+    {
+     "label": "Arizona Revised Statutes 28-3174",
+     "url": "https://azleg.gov/ars/28/03174.htm"
+    }
+   ]
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "label": "Arkansas DFA, Learner's and intermediate license",
+     "url": "https://www.dfa.arkansas.gov/office/driver-services/licenses-ids-permits/graduated-licenses/learners-and-intermediate-license/"
+    }
+   ]
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "At least 6 months with a permit before the driving test.",
+   "alt": "Driver education and 6 hours with a licensed driving school are required as well.",
+   "certify": "Supervised by a licensed adult 25 or older. Track the hours on the DMV's Supervised Driving Log.",
+   "quote": "Practice driving for at least 50 hours with a California-licensed driver who is at least 25 years old. Ten hours must be at night.",
+   "sources": [
+    {
+     "label": "California DMV Driver Handbook, getting a permit and license",
+     "url": "https://dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/"
+    },
+    {
+     "label": "California DMV Teen Driver Roadmap",
+     "url": "https://www.dmv.ca.gov/portal/driver-education-and-safety/teen-driver-roadmap/"
+    }
+   ]
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "A full 12 months, or until the 18th birthday, whichever comes first.",
+   "certify": "Completed and signed Drive Time Log Sheets, printed, at the license appointment.",
+   "quote": "log at least at least 50 total hours of supervised driving ... 10 hours of the 50 hours must be driven at night",
+   "change": "From 1 January 2027, permit applicants aged 15 to 17 must complete a 30-hour driver education course first. The 12-month hold and the 50-hour log stay the same.",
+   "sources": [
+    {
+     "label": "Colorado DMV, permits and first-time driver license (under 21)",
+     "url": "https://dmv.colorado.gov/permits-first-time-driver-license"
+    },
+    {
+     "label": "Colorado DMV, new 2027 driving laws for teens",
+     "url": "https://dmv.colorado.gov/press-release/new-2027-colorado-driving-laws-targeting-teen-safety"
+    }
+   ]
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "status": "ok",
+   "hours": 40,
+   "night": null,
+   "hold": "120 days with commercial or high-school training, or 180 days with home training.",
+   "certify": "The Qualified Trainer signs Form R-229.",
+   "quote": "40 hours of practice driving behind-the-wheel may be given by any combination of commercial/secondary/parent instruction.",
+   "sources": [
+    {
+     "label": "Connecticut DMV, teen driver's license",
+     "url": "https://portal.ct.gov/dmv/licenses-permits-ids/teen-drivers-license"
+    }
+   ]
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "At least 12 months on the Level 1 Learner's Permit before a Class D license. The first 6 months are supervised driving only.",
+   "certify": "A parent or guardian certifies the hours.",
+   "quote": "a parent or guardian shall certify that the permit holder has completed 50 hours of driving time ... which shall include 10 hours of nighttime driving",
+   "sources": [
+    {
+     "label": "Delaware Code, Title 21, section 2710",
+     "url": "https://delcode.delaware.gov/title21/c027/sc01/index.html"
+    }
+   ]
+  },
+  {
+   "code": "DC",
+   "name": "District of Columbia",
+   "status": "ok",
+   "hours": 40,
+   "night": null,
+   "hold": "At least 6 months on a learner permit before the provisional license.",
+   "alt": "A later step, the full license with conditions, needs a signed form showing at least 10 more hours of night driving.",
+   "certify": "Each tutor (21 or older, with a full license) signs the Certification of Eligibility for Provisional License (DMV-GRAD-HR40) and the applicant signs too.",
+   "quote": "certifying that you have practiced driving skills for at least 40 hours accompanied by a driver/tutor(s) who is 21 years or older",
+   "sources": [
+    {
+     "label": "DC DMV, Certification of Eligibility for Provisional License (40 hours)",
+     "url": "https://dmv.dc.gov/sites/default/files/dc/sites/dmv/publication/attachments/form_40_hours.pdf"
+    },
+    {
+     "label": "DC DMV, provisional license",
+     "url": "https://dmv.dc.gov/node/1119121"
+    }
+   ]
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "At least 12 months on the learner's license, or until 18, whichever comes first.",
+   "certify": "A parent, legal guardian or responsible adult 21 or older signs the Certification of Minor Driving Experience (HSMV 71143), notarized or witnessed by an examiner.",
+   "quote": "certifying the driver has 50 hours of driving experience, of which 10 hours must be at night.",
+   "sources": [
+    {
+     "label": "Florida HSMV, licensing requirements for teens",
+     "url": "https://flhsmv.gov/driver-licenses-id-cards/licensing-requirements-teens-graduated-driver-license-laws-driving-curfews/"
+    },
+    {
+     "label": "Form HSMV 71143",
+     "url": "https://www.flhsmv.gov/pdf/forms/71143.pdf"
+    }
+   ]
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "status": "ok",
+   "hours": 40,
+   "night": 6,
+   "hold": "1 year and 1 day on the learner's permit before a Class D license.",
+   "certify": "The parent attests to the hours. A driving log is not required.",
+   "quote": "40 hours of supervised driving with a parent or guardian (6 hours of the 40 hours must be at night)",
+   "sources": [
+    {
+     "label": "Georgia DDS, Joshua's Law requirements",
+     "url": "https://dds.georgia.gov/node/3571"
+    }
+   ]
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "label": "Hawaii Revised Statutes 286-102.6 (provisional license)",
+     "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0286/HRS_0286-0102_0006.htm"
+    },
+    {
+     "label": "City and County of Honolulu, Graduated Driver Licensing",
+     "url": "https://www.honolulu.gov/csd/graduated-driver-licensing-program-gdl/"
+    }
+   ]
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "The hours are built up over at least 6 months.",
+   "quote": "Over a period of time not less than six (6) months, the permittee shall accumulate at least fifty (50) hours of supervised driving time, ten (10) hours of which shall be during hours of darkness",
+   "sources": [
+    {
+     "label": "Idaho Code 49-307",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/title49/t49ch3/sect49-307/"
+    }
+   ]
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "At least 9 months on the permit.",
+   "certify": "A parent or legal guardian certifies the hours.",
+   "quote": "Must practice driving a minimum of 50 hours, including 10 hours at night, supervised by a parent or adult age 21 or older with a valid driver's license",
+   "sources": [
+    {
+     "label": "Illinois Secretary of State, Graduated Driver's License",
+     "url": "https://www.ilsos.gov/departments/drivers/teen-driver-safety/gdl.html"
+    }
+   ]
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "A valid learner's permit for 180 days.",
+   "certify": "Logged on the Supervised Driving Practice Log (State Form 54706). Required even after driver education.",
+   "quote": "You must complete 50 hours of logged drive time; 10 hours must be nighttime driving.",
+   "sources": [
+    {
+     "label": "Indiana BMV, driver education",
+     "url": "https://www.in.gov/bmv/licenses-permits-ids/driver-education"
+    }
+   ]
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "status": "ok",
+   "hours": 20,
+   "night": 2,
+   "nightText": "2 after sunset and before sunrise",
+   "hold": "At least 12 months on the instruction permit before an intermediate license.",
+   "alt": "The full license later needs 10 more hours, 2 at night, after 12 months on the intermediate license.",
+   "certify": "A parent, guardian or custodian signs an affidavit on the department's form.",
+   "quote": "accumulated a total of twenty hours of street or highway driving of which two hours were conducted after sunset and before sunrise",
+   "sources": [
+    {
+     "label": "Iowa Code 321.180B",
+     "url": "https://www.legis.iowa.gov/docs/code/321.180B.pdf"
+    }
+   ]
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "The instruction permit is held for 1 year to advance to the restricted license.",
+   "certify": "An affidavit signed by a parent or guardian. No log is required.",
+   "quote": "stating that they have completed at least 50 hours of practice driving, with at least 10 practice hours at night",
+   "sources": [
+    {
+     "label": "Kansas Department of Revenue, teen driving FAQ",
+     "url": "https://ksrevenue.gov/dovteenfaq.html"
+    }
+   ]
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "status": "ok",
+   "hours": 60,
+   "night": 10,
+   "hold": "At least 180 days on the instruction permit.",
+   "certify": "A statement signed by a parent or guardian.",
+   "quote": "attesting that the applicant has completed at least sixty (60) hours of supervised driving experience, including at least ten (10) hours at night",
+   "sources": [
+    {
+     "label": "Kentucky Revised Statutes 186.452",
+     "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55914"
+    }
+   ]
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "status": "ok",
+   "hours": 50,
+   "night": 15,
+   "hold": "At least 180 days on the learner's license.",
+   "certify": "A signed statement from a parent or legal guardian.",
+   "quote": "a minimum of fifty hours of supervised driving practice. At least fifteen of these hours must be nighttime driving.",
+   "sources": [
+    {
+     "label": "Louisiana Revised Statutes 32:407",
+     "url": "https://www.legis.la.gov/legis/Law.aspx?d=88384"
+    }
+   ]
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "status": "ok",
+   "hours": 70,
+   "night": 10,
+   "hold": "Under 21: 6 months from the date the learner's permit was issued.",
+   "certify": "A parent, stepparent, guardian or spouse (or an employer) certifies on the Secretary of State's form.",
+   "quote": "The person has completed a minimum of 70 hours of driving, including 10 hours of night driving",
+   "sources": [
+    {
+     "label": "Maine Revised Statutes, Title 29-A, section 1304",
+     "url": "https://legislature.maine.gov/legis/statutes/29-A/title29-Asec1304.html"
+    }
+   ]
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "status": "ok",
+   "hours": 60,
+   "night": 10,
+   "hold": "Under 18: at least 9 months on the learner's permit.",
+   "certify": "The supervising driver keeps track of the hours.",
+   "quote": "Complete 60 supervised practice driving hours, including at least 10 nighttime hours",
+   "sources": [
+    {
+     "label": "Maryland MVA, learner's permit",
+     "url": "https://mva.maryland.gov/your-mva-guide/teens-new-drivers/learners-permit"
+    }
+   ]
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "status": "ok",
+   "hours": 40,
+   "night": null,
+   "hold": "At least 6 months on a learner's permit before applying.",
+   "alt": "30 hours if the applicant completed a driver skills development program.",
+   "certify": "A certified statement from a parent or guardian (or a designee 21 or older).",
+   "quote": "completed not less than 40 hours of supervised driving, or 30 hours of supervised driving if the applicant has successfully completed a driver skills development program",
+   "sources": [
+    {
+     "label": "Massachusetts General Laws, chapter 90, section 8",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section8"
+    }
+   ]
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "alt": "Before Segment 2 of driver education: at least 30 of the hours (2 at night) and 3 months on the Level 1 license.",
+   "certify": "Teens keep a driving log.",
+   "quote": "Teens are required to keep a driving log and complete a minimum of 50 hours of supervised driving (10 hours at nighttime) before they can take the driving skills test",
+   "sources": [
+    {
+     "label": "Michigan Department of State, new drivers under 18",
+     "url": "https://www.michigan.gov/sos/license-id/new-drivers-under-18"
+    }
+   ]
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "status": "ok",
+   "hours": 50,
+   "night": 15,
+   "hold": "An instruction permit for the 6 months before applying for the provisional license.",
+   "alt": "40 hours if a parent or guardian completes the 90-minute parent awareness class.",
+   "certify": "A supervised driving log signed by a parent or guardian.",
+   "quote": "must spend at least 50 hours behind the wheel supervised by a parent or guardian, including 15 hours at night",
+   "sources": [
+    {
+     "label": "Minnesota DPS, graduated driver's license",
+     "url": "https://dps.mn.gov/divisions/ots/safe-driving-information-and-laws/driving-safety-tips/teen-driving/graduated-dl"
+    },
+    {
+     "label": "Minnesota Statutes 171.055",
+     "url": "https://www.revisor.mn.gov/statutes/?id=171.055"
+    }
+   ]
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "status": "ok",
+   "hours": 50,
+   "night": null,
+   "hold": "At least 12 months on the permit (applicants 17 and older are exempt).",
+   "certify": "A parent, teacher or guardian signs the Affidavit for Road Test Waiver.",
+   "quote": "has held the permit for at least one year and has been given a minimum of 50 hours of driving instruction",
+   "sources": [
+    {
+     "label": "Mississippi DPS Driver Service Bureau, Regular Learner's Permit",
+     "url": "https://www.driverservicebureau.dps.ms.gov/Drivers/Learners_Permit"
+    },
+    {
+     "label": "Affidavit for Road Test Waiver",
+     "url": "https://www.driverservicebureau.dps.ms.gov/sites/default/files/2023.10%20Road%20Test%20Waiver_2.pdf"
+    }
+   ]
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "status": "ok",
+   "hours": 40,
+   "night": 10,
+   "nightText": "at least 10 between sunset and sunrise",
+   "hold": "At least 182 days on the instruction permit.",
+   "certify": "A qualified person or grandparent goes to the license office to verify the hours.",
+   "quote": "You must have received 40 hours of driving instruction, including a minimum of 10 hours of nighttime driving",
+   "sources": [
+    {
+     "label": "Missouri DOR, graduated driver license",
+     "url": "https://dor.mo.gov/driver-license/issuance/graduated-driver-license/details.html"
+    }
+   ]
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "At least 6 months on a learner license or traffic education permit.",
+   "alt": "With an alternative traffic education course approved by the Department of Justice: 75 hours, 15 at night.",
+   "certify": "A parent, legal guardian or responsible adult signs the Graduated Driver Licensing Certification (form 21-1600).",
+   "quote": "has completed 50 hours of supervised driving experience, 10 of which were at night",
+   "sources": [
+    {
+     "label": "Montana MVD, form 21-1600",
+     "url": "https://mvdmt.gov/wp-content/uploads/2023/10/21-1600-Graduated-Driver-Licensing-Certification.pdf"
+    },
+    {
+     "label": "Montana Code 61-5-132",
+     "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0320/0610-0050-0010-0320.html"
+    }
+   ]
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "nightText": "at least 10 between sunset and sunrise",
+   "hold": "At least 6 months on the learner's or school permit.",
+   "alt": "Or complete a DMV-approved Nebraska driver safety course instead.",
+   "certify": "A 50-hour certification form signed by a parent, guardian or licensed driver 21 or older.",
+   "quote": "verifying that the applicant has completed fifty hours of lawful motor vehicle operation ... including at least ten hours of motor vehicle operation between sunset and sunrise",
+   "sources": [
+    {
+     "label": "Nebraska DMV, Provisional Operator's Permit",
+     "url": "https://dmv.nebraska.gov/dl/pop"
+    },
+    {
+     "label": "Nebraska Revised Statute 60-4,120.01",
+     "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-4%2C120.01"
+    }
+   ]
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "alt": "Without driver education the practice rises to 100 hours, 10 at night (only allowed when no classroom course is within 30 miles and there is no internet access).",
+   "certify": "A parent or guardian signs the first page of form DLD-130, even when the RoadReady app is used.",
+   "quote": "You must complete at least 50 hours of supervised driving, including 10 hours at night.",
+   "sources": [
+    {
+     "label": "Nevada DMV, driver education for teens",
+     "url": "https://dmv.nv.gov/driveeduteens.htm"
+    }
+   ]
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "status": "ok",
+   "hours": 40,
+   "night": 10,
+   "nightText": "at least 10 from half an hour after sunset",
+   "quote": "a person under the age of 18 shall also certify the completion of 40 hours of additional supervised driving time ... at least 10 of the hours of additional supervised driving time were during the period from 1/2 hour after sunset",
+   "sources": [
+    {
+     "label": "New Hampshire RSA 263:19",
+     "url": "https://gc.nh.gov/rsa/html/XXI/263/263-19.htm"
+    }
+   ]
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "nightText": "at least 10 during hours of darkness",
+   "hold": "At least 6 months from the permit date before the road test (3 months if over 21).",
+   "alt": "Applies to permits issued on or after 1 February 2025, for drivers under 21.",
+   "certify": "A signed Certification of Supervised Driving (form BA-CSD), signed by the parent, guardian or supervising driver.",
+   "quote": "a minimum of 50 hours of practice driving ... 10 of which must be completed during hours of darkness",
+   "sources": [
+    {
+     "label": "NJ MVC press release, 31 January 2025",
+     "url": "https://www.nj.gov/mvc/press/archives/2025/01312025.htm"
+    },
+    {
+     "label": "NJ MVC, first driver license",
+     "url": "https://nj.gov/mvc/license/firstlic.htm"
+    }
+   ]
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "At least 6 months on the instructional permit.",
+   "certify": "A parent or guardian certifies in writing and signs the driving log.",
+   "quote": "Complete a total of 50 hours of supervised driving practice, including at least 10 hours at night.",
+   "sources": [
+    {
+     "label": "New Mexico MVD, instructional permit",
+     "url": "https://www.mvd.newmexico.gov/chapter-3-instructional-permit/"
+    }
+   ]
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "status": "ok",
+   "hours": 50,
+   "night": 15,
+   "nightText": "at least 15 after sunset",
+   "hold": "At least 6 months from the permit date before scheduling the road test.",
+   "certify": "A parent or guardian signs the Certification of Supervised Driving (MV-262), brought to the road test.",
+   "quote": "a minimum of 50 hours of supervised practice driving ... at least 15 hours of driving after sunset",
+   "sources": [
+    {
+     "label": "NY DMV, complete pre-licensing requirements",
+     "url": "https://dmv.ny.gov/driver-license/complete-pre-licensing-requirements"
+    }
+   ]
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "status": "ok",
+   "hours": 60,
+   "night": 10,
+   "hold": "At least 9 months on the limited learner permit.",
+   "alt": "No more than 10 hours a week may be counted.",
+   "certify": "A driving log signed by the supervising driver and submitted to the Division.",
+   "quote": "detailing a minimum of 60 hours as the operator of a motor vehicle ... at least 10 hours of the required driving occurred during nighttime hours",
+   "sources": [
+    {
+     "label": "NC General Statutes 20-11",
+     "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-11.html"
+    },
+    {
+     "label": "NCDOT, Level 2 limited provisional license",
+     "url": "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/level2.aspx"
+    }
+   ]
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "status": "ok",
+   "hours": 50,
+   "night": null,
+   "nightText": "must include night driving (no set number), as well as gravel or dirt roads, rural and urban driving, and winter conditions",
+   "hold": "Under 18: at least 6 months on an instruction permit, or 12 months if under 16.",
+   "alt": "The 50 hours are set for the restricted license for ages 14 and 15.",
+   "quote": "accumulated a minimum of fifty hours of supervised, behind-the-wheel driving experience in various driving conditions and situations that include night driving",
+   "sources": [
+    {
+     "label": "North Dakota Century Code 39-06 (sections 39-06-04 and 39-06-17)",
+     "url": "https://www.ndlegis.gov/cencode/t39c06.pdf"
+    },
+    {
+     "label": "NDDOT, ages 14 and 15",
+     "url": "https://www.dot.nd.gov/node/5507"
+    }
+   ]
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "nightText": "at least 10 from half an hour after sunset to half an hour before sunrise",
+   "hold": "At least 6 months on the temporary instruction permit.",
+   "certify": "The Fifty Hour Affidavit (BMV 5791), signed by an eligible adult before a notary.",
+   "quote": "Driver must complete 50 hours of driving, with at least 10 hours of night driving",
+   "sources": [
+    {
+     "label": "Ohio BMV, graduated driver licensing",
+     "url": "https://bmv.ohio.gov/dl-gdl.aspx"
+    },
+    {
+     "label": "Form BMV 5791",
+     "url": "https://dam.assets.ohio.gov/image/upload/publicsafety.ohio.gov/bmv5791.pdf"
+    }
+   ]
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "A learner permit held for 180 days.",
+   "certify": "A parent or legal guardian, or a notarized Affidavit of Driver Training.",
+   "quote": "Must have had at least 50 hours (10 hours at night) of behind-the-wheel training from a licensed driver at least 21 years old.",
+   "sources": [
+    {
+     "label": "Service Oklahoma, intermediate license",
+     "url": "https://oklahoma.gov/service/all-pages/intermediate-license.html"
+    }
+   ]
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "status": "ok",
+   "hours": 100,
+   "night": null,
+   "hold": "An instruction permit for 6 months.",
+   "alt": "50 hours if the teen took and passed an approved driver education course.",
+   "certify": "Only practice with a supervisor licensed for at least 3 years counts.",
+   "quote": "Complete 100 hours supervised driving experience, or 50 hours if you have taken and passed an approved Driver Ed course.",
+   "sources": [
+    {
+     "label": "Oregon DMV, teen license",
+     "url": "https://www.oregon.gov/odot/DMV/Teen/Pages/License.aspx"
+    }
+   ]
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "status": "ok",
+   "hours": 65,
+   "night": 10,
+   "nightText": "at least 10 at night and 5 in bad weather",
+   "hold": "6 months from the permit issue date.",
+   "certify": "A signed certificate of completion for the 65 hours.",
+   "quote": "at least 65 hours of behind-the-wheel skill-building, including no less than 10 hours of nighttime driving and five hours of bad weather driving",
+   "sources": [
+    {
+     "label": "PA Driver's Manual, applying for a learner's permit",
+     "url": "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual/online-drivers-manual/applying-for-a-learners-permit.html"
+    }
+   ]
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "At least 6 months on the limited instruction permit.",
+   "certify": "A statement signed by a parent or guardian.",
+   "quote": "obtained a minimum of fifty (50) hours of experience with ten (10) of those at night",
+   "sources": [
+    {
+     "label": "Rhode Island General Laws 31-10-6",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-10/31-10-6.htm"
+    }
+   ]
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "status": "ok",
+   "hours": 40,
+   "night": 10,
+   "hold": "More than 180 days on the beginner's permit.",
+   "certify": "Form PDLA (Certification of School Attendance, Driver's Education, and Driving Practice).",
+   "quote": "You have practiced driving with a qualified, licensed individual for at least 40 hours, including ten hours of night driving.",
+   "sources": [
+    {
+     "label": "SCDMV, getting your first SC driver's license",
+     "url": "https://dmv.sc.gov/Driver-Services/Drivers-License/Teenage-drivers"
+    }
+   ]
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "nightText": "at least 10 at night and 10 in bad weather",
+   "hold": "At least 275 days on the instruction permit (for permits issued after 1 July 2020).",
+   "certify": "A parent or legal guardian attests in writing.",
+   "quote": "Ten of the mandated hours must be in inclement weather and no less than ten hours must be during night time hours.",
+   "sources": [
+    {
+     "label": "South Dakota Codified Laws 32-12-11",
+     "url": "https://sdlegislature.gov/api/Statutes/32-12-11.html?all=true"
+    }
+   ]
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "A valid learner permit for at least 180 days.",
+   "certify": "A 50-Hour Certification form signed by a parent, guardian or driving instructor.",
+   "quote": "Must have 50 hours of behind the wheel driving experience including 10 hours of night driving",
+   "sources": [
+    {
+     "label": "Tennessee Driver Services, Teen/Graduated Driver License",
+     "url": "https://www.tn.gov/safety/driver-services/classd/teengdl.html"
+    }
+   ]
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "status": "ok",
+   "hours": 30,
+   "night": 10,
+   "hold": "A learner license for at least 6 months.",
+   "certify": "Certified by a parent or guardian; the state publishes a 30-hour log.",
+   "quote": "30 hours of behind the wheel driving practice, of which at least 10 hours must be at night",
+   "sources": [
+    {
+     "label": "Texas DPS, provisional license as a teen",
+     "url": "https://www.dps.texas.gov/section/driver-license/texas-provisional-license-teen"
+    },
+    {
+     "label": "TDLR, parent-taught behind the wheel",
+     "url": "https://www.tdlr.texas.gov/driver/education/parent-taught/behind-the-wheel.htm"
+    }
+   ]
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "status": "ok",
+   "hours": 40,
+   "night": 10,
+   "nightText": "at least 10 after sunset",
+   "hold": "6 months (for 15-year-olds, also until age 16).",
+   "quote": "Practice Driving Hours Required: 40 (10 after sunset)",
+   "sources": [
+    {
+     "label": "Utah Driver License Division, learner permit",
+     "url": "https://dld.utah.gov/learner-permit/"
+    }
+   ]
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "status": "ok",
+   "hours": 40,
+   "night": 10,
+   "hold": "A learner's permit for at least 1 year.",
+   "certify": "Certified by a licensed parent or guardian, or a driver education instructor, on the DMV's form.",
+   "quote": "at least 40 hours of practice behind the wheel, at least 10 of which was nighttime driving",
+   "sources": [
+    {
+     "label": "Vermont Statutes, Title 23, section 607",
+     "url": "https://legislature.vermont.gov/statutes/section/23/009/00607"
+    }
+   ]
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "status": "ok",
+   "hours": 45,
+   "night": 15,
+   "nightText": "at least 15 after sunset",
+   "hold": "Under 18: at least 9 months on the learner's permit.",
+   "certify": "A parent, foster parent or legal guardian certifies on the Commissioner's form.",
+   "quote": "at least 45 hours, at least 15 of which were after sunset, as certified by his parent, foster parent, or legal guardian",
+   "sources": [
+    {
+     "label": "Code of Virginia 46.2-335",
+     "url": "https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-335/"
+    },
+    {
+     "label": "Virginia DMV, apply for a learner's permit",
+     "url": "https://www.dmv.virginia.gov/licenses-ids/learners/apply"
+    }
+   ]
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "At least 6 months on the instruction permit.",
+   "certify": "Certification from a parent, guardian, employer or responsible adult.",
+   "quote": "the applicant has had at least 50 hours of driving experience, 10 of which were at night",
+   "sources": [
+    {
+     "label": "Revised Code of Washington 46.20.075",
+     "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.075"
+    }
+   ]
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "A Level I permit for 6 months.",
+   "alt": "Or a driver's education course approved by the State Department of Education instead of the 50 hours.",
+   "certify": "Certified by a parent, legal guardian or other responsible adult over 21 on the 50-hour certification form.",
+   "quote": "Must have 50 hour certification form completed, with 10 of the hours being at night.",
+   "sources": [
+    {
+     "label": "WV DMV, graduated driver's licensing",
+     "url": "https://dmv.wv.gov/graduated-drivers-licensing-gdl"
+    },
+    {
+     "label": "WV Code 17B-2-3a",
+     "url": "https://code.wvlegislature.gov/17B-2-3A/"
+    }
+   ]
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "An instruction permit for at least 6 months.",
+   "quote": "Have 50 hours of driving experience (10 of which must be at night).",
+   "sources": [
+    {
+     "label": "Wisconsin DMV, probationary license requirements",
+     "url": "https://wisconsindot.gov/pages/dmv/teen-driver/yr-frst-lcns/drivrlic.aspx"
+    }
+   ]
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "status": "ok",
+   "hours": 50,
+   "night": 10,
+   "hold": "A learner's permit for at least 10 days before the intermediate permit.",
+   "certify": "The state's certification form (an optional log is on its forms page).",
+   "quote": "You have completed 50 actual driving hours behind the wheel of a vehicle, including 10 hours of night driving.",
+   "sources": [
+    {
+     "label": "WYDOT, learner permits",
+     "url": "https://dot.state.wy.us/home/driver_license_records/driver-license/learner-permits.html"
+    }
+   ]
+  }
+ ]
+}
