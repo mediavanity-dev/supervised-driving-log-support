@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mediavanity-dev.github.io/supervised-driving-log-support/sitemap.xml
